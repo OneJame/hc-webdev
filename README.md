@@ -10,6 +10,8 @@ The website functions very simply, you can click on the cards to go to the repre
 
 I submitted this to Hack Club's [Voyage](voyage.hackclub.com) and it took me around five hours to build.
 
+AI was used very minimally to fix some bugs.
+
 ![The site!](image.png)
 
 I want to do the same to cad.hackclub.com next! :)
